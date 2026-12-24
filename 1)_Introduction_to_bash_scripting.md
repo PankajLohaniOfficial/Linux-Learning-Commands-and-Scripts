@@ -2,7 +2,8 @@
 
 ---
 
--- What is a Shell?
+## What is a Shell?
+
 **- - - - Definition - - - -**
 A Shell is a command-line interpreter that acts as an interface between the user and the operating system.
 
@@ -25,10 +26,10 @@ suppose you execute:
 
 ![Image of process that takes place](image.png)
 
-User - > Gives commands
-Terminal - > Provides interface to enter commands
-Shell - > Interprets commands
-Kernel - > Manages hardware and system resources
+- User - > Gives commands
+- Terminal - > Provides interface to enter commands
+- Shell - > Interprets commands
+- Kernel - > Manages hardware and system resources
 
 
 **Important**: 
@@ -37,7 +38,7 @@ The shell does not directly control hardware. The kernel handles core operating-
 ---
 
 
--- Why do we need a Shell?
+## Why do we need a Shell?
 
 Imagine we want to perform these operations:
 - Create 100 users.
