@@ -4,7 +4,7 @@
 
 ## What is a Shell?
 
-**- - - - Definition - - - -**
+**Definition**
 A Shell is a command-line interpreter that acts as an interface between the user and the operating system.
 
 **In simple :** Shell takes commands from the user, interprets them, and requests the operating system to execute them.
