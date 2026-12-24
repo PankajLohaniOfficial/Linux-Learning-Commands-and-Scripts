@@ -1,8 +1,7 @@
-1)- Introduction to Bash Scripting
 
 ---
-
 ## What is a Shell?
+---
 
 **Definition**
 A Shell is a command-line interpreter that acts as an interface between the user and the operating system.
@@ -36,6 +35,7 @@ suppose you execute:
 The shell does not directly control hardware. The kernel handles core operating-system operations.
 
 ---
+---
 
 
 ## Why do we need a Shell?
@@ -54,4 +54,6 @@ This is why Shell is very important in Linux administration and DevOps.
 
 
 ---
+---
+
 
