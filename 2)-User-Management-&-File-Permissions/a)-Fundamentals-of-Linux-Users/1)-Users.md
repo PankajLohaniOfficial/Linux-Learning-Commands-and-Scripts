@@ -103,4 +103,4 @@ Answer: Running applications as root gives them extensive privileges. If an appl
 `su - developer` - This command basically swithches the user to the developer user which we created earlier.
 
 
-[Next Topic](https://github.com/PankajLohaniOfficial/Linux-Learning-Commands-and-Scripts/blob/main/2-User-Management-%26-File-Permissions/a)-Fundamentals-of-Linux-Users/2)-User-Account-In-Linux.md)
+[Next Topic](https://github.com/PankajLohaniOfficial/Linux-Learning-Commands-and-Scripts/blob/main/2-User-Management-%26-File-Permissions/a-Fundamentals-of-Linux-Users/2-User-Account-In-Linux.md)
