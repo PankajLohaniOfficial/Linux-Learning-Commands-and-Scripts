@@ -85,6 +85,7 @@ Example: Identifying which account executed an administrative command.
 ---
 
 **IMPORTANT QUES**
+
 Why shouldn't every application run as root?
 
 Answer: Running applications as root gives them extensive privileges. If an application is compromised, an attacker may gain significant control over the system. Dedicated accounts help follow the principle of least privilege.
@@ -93,6 +94,7 @@ Answer: Running applications as root gives them extensive privileges. If an appl
 
 ## Creating the user:
 **(Creating the user using the method adduser)**
+
 `sudo adduser developer` - This command creates the user whose name is developer.
 
 ---
