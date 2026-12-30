@@ -52,7 +52,7 @@ export name
 ```
 
 ### How does an environment variable work internally
-![environment variable working](image-3.png)
+![environment variable working](../image-3.png)
 
 
 ## How to create Environment Variables?

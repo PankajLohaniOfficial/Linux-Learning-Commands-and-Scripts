@@ -23,7 +23,7 @@ suppose you execute:
 5. You get control back in the terminal.
 
 
-![Image of process that takes place](image.png)
+![Image of process that takes place](../image.png)
 
 - User - > Gives commands
 - Terminal - > Provides interface to enter commands
@@ -60,7 +60,7 @@ This is why Shell is very important in Linux administration and DevOps.
 Bash stands for **Bourne Again Shell**.
 It is  a popular Unix shell that allows users to execute commands and write scripts to automate tasks.
 
-![Example of bash](image-1.png)
+![Example of bash](../image-1.png)
 
 
 ---
