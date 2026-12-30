@@ -22,7 +22,7 @@ echo "$username"
 developer
 ```
 
-![variable image](../image-2.png)
+![variable image](../image%20assets/image-2.png)
 
 
 ---

@@ -23,7 +23,7 @@ suppose you execute:
 5. You get control back in the terminal.
 
 
-![Image of process that takes place](../image.png)
+![Image of process that takes place](../image%20assets/image.png)
 
 - User - > Gives commands
 - Terminal - > Provides interface to enter commands
@@ -60,7 +60,7 @@ This is why Shell is very important in Linux administration and DevOps.
 Bash stands for **Bourne Again Shell**.
 It is  a popular Unix shell that allows users to execute commands and write scripts to automate tasks.
 
-![Example of bash](../image-1.png)
+![Example of bash](../image%20assets/image-1.png)
 
 
 ---
@@ -101,3 +101,5 @@ Think of it like this:
 2)- `echo $SHELL` - Output will be -> `/bin/bash` -> This tells us that our default login shell is Bash.
 
 3)- `ps -p $$` - This Check our's current running shell process.
+
+---
